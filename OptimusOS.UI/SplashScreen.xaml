@@ -1,0 +1,104 @@
+<Window x:Class="OptimusOS.UI.SplashScreen"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="OptimusOS" 
+        Height="450" Width="650"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        Topmost="True">
+    
+    <Border CornerRadius="16" BorderBrush="#40FFFFFF" BorderThickness="1">
+        <!-- Vibrant Red-Blue Gradient Background -->
+        <Border.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="#1A237E" Offset="0"/>
+                <GradientStop Color="#0D47A1" Offset="0.35"/>
+                <GradientStop Color="#6A1B9A" Offset="0.5"/>
+                <GradientStop Color="#C62828" Offset="0.7"/>
+                <GradientStop Color="#B71C1C" Offset="1"/>
+            </LinearGradientBrush>
+        </Border.Background>
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="30" ShadowDepth="0" Opacity="0.8" Color="#000"/>
+        </Border.Effect>
+        
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="70"/>
+            </Grid.RowDefinitions>
+
+            <!-- Logo and Animated "OPTIMUS" Text -->
+            <StackPanel Grid.Row="0" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <!-- Logo Placeholder -->
+                <Border x:Name="LogoBorder" Width="100" Height="100" CornerRadius="50">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="30" ShadowDepth="0" Opacity="0.8" Color="#E53935"/>
+                    </Border.Effect>
+                    <Image Source="pack://application:,,,/Assets/autobot_logo_100x100.png" Width="100" Height="100" Stretch="Uniform"/>
+                </Border>
+
+                <!-- Animated OPTIMUS Text -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,25,0,0">
+                    <TextBlock x:Name="Letter_C" Text="O" FontSize="52" FontWeight="Bold" 
+                               Foreground="#40FFFFFF" FontFamily="Segoe UI Black"/>
+                    <TextBlock x:Name="Letter_H" Text="P" FontSize="52" FontWeight="Bold" 
+                               Foreground="#40FFFFFF" FontFamily="Segoe UI Black"/>
+                    <TextBlock x:Name="Letter_A" Text="T" FontSize="52" FontWeight="Bold" 
+                               Foreground="#40FFFFFF" FontFamily="Segoe UI Black"/>
+                    <TextBlock x:Name="Letter_N" Text="I" FontSize="52" FontWeight="Bold" 
+                               Foreground="#40FFFFFF" FontFamily="Segoe UI Black"/>
+                    <TextBlock x:Name="Letter_C2" Text="M" FontSize="52" FontWeight="Bold" 
+                               Foreground="#40FFFFFF" FontFamily="Segoe UI Black"/>
+                    <TextBlock x:Name="Letter_E" Text="U" FontSize="52" FontWeight="Bold" 
+                               Foreground="#40FFFFFF" FontFamily="Segoe UI Black"/>
+                    <TextBlock x:Name="Letter_S" Text="S" FontSize="52" FontWeight="Bold" 
+                               Foreground="#40FFFFFF" FontFamily="Segoe UI Black"/>
+                </StackPanel>
+
+                <!-- Tagline -->
+                <TextBlock x:Name="Tagline" Text="" FontSize="14" FontStyle="Italic"
+                           Foreground="#CCCCCC" HorizontalAlignment="Center" Margin="0,8,0,0"/>
+            </StackPanel>
+
+            <!-- OptimusOS Title -->
+            <StackPanel Grid.Row="1" HorizontalAlignment="Center" Margin="0,0,0,10">
+                <TextBlock Text="OptimusOS" FontSize="28" FontWeight="Light" 
+                           Foreground="White" HorizontalAlignment="Center"/>
+            </StackPanel>
+
+            <!-- Loading Progress -->
+            <StackPanel Grid.Row="2" Margin="80,10">
+                <Border Height="6" CornerRadius="3" Background="#30FFFFFF">
+                    <Border x:Name="ProgressBar" CornerRadius="3" HorizontalAlignment="Left" Width="0">
+                        <Border.Background>
+                            <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                <GradientStop Color="#E53935" Offset="0"/>
+                                <GradientStop Color="#1565C0" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Border.Background>
+                    </Border>
+                </Border>
+            </StackPanel>
+
+            <!-- Loading Message -->
+            <TextBlock x:Name="LoadingText" Grid.Row="3" Text="" 
+                       FontSize="11" Foreground="#CCCCCC" HorizontalAlignment="Center" 
+                       Margin="0,8,0,0"/>
+
+            <!-- Footer -->
+            <StackPanel Grid.Row="4" VerticalAlignment="Center">
+                <TextBlock Text="Version 2.0.0 • Operating System Simulator" FontSize="10" 
+                           Foreground="#80FFFFFF" HorizontalAlignment="Center"/>
+                <TextBlock Text="© 2025 Autobots • More than Meets the Eye" FontSize="9" 
+                           Foreground="#60FFFFFF" HorizontalAlignment="Center" Margin="0,3,0,0"/>
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>

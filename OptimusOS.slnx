@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="OptimusOS.Console/OptimusOS.Console.csproj" />
+  <Project Path="OptimusOS.Core/OptimusOS.Core.csproj" />
+  <Project Path="OptimusOS.UI/OptimusOS.UI.csproj" />
+</Solution>
